@@ -12,5 +12,5 @@ jobs:
            - name:  list files
              run:   ls
 
-          - name: Read files
+          - name: Read file
              run: cat README.md
